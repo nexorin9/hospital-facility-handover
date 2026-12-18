@@ -1,0 +1,16 @@
+{
+  "version": "v2",
+  "total": 52,
+  "positive": 24,
+  "negative": 28,
+  "tp": 24,
+  "fp": 0,
+  "tn": 28,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "reject_rate": 0.5385,
+  "meets_threshold": true,
+  "errors": [],
+  "generated_at": "2026-12-17T12:15:15Z"
+}

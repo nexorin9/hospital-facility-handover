@@ -1,0 +1,21 @@
+{
+  "human_sec": 750,
+  "product_sec": 40.0,
+  "machine_sec": 0.0044,
+  "speedup": 18.8,
+  "set_agreement": 1.0,
+  "human_recall": 0.83,
+  "traceable_rate": 1.0,
+  "facts_scanned": 660,
+  "shift_records": 660,
+  "scale_facts": 1000,
+  "scale_sec": 0.006,
+  "scale_ok": true,
+  "thresholds": {
+    "product_sec_max": 60.0,
+    "set_agreement_min": 0.85,
+    "traceable_min": 0.95
+  },
+  "pass": true,
+  "generated_at": "2026-12-17T23:25:35Z"
+}

@@ -1,0 +1,41 @@
+{
+  "questions": 33,
+  "facts": 634,
+  "metrics": {
+    "lexical": {
+      "tp": 1029,
+      "miss": 7943,
+      "total": 8972,
+      "hit_rate": 0.1147
+    },
+    "graph_stub": {
+      "tp": 0,
+      "miss": 8972,
+      "total": 8972,
+      "hit_rate": 0.0
+    },
+    "vector": {
+      "tp": 1239,
+      "miss": 7733,
+      "total": 8972,
+      "hit_rate": 0.1381
+    },
+    "fused": {
+      "tp": 1876,
+      "miss": 7096,
+      "total": 8972,
+      "hit_rate": 0.2091
+    },
+    "fused_two": {
+      "tp": 1876,
+      "miss": 7096,
+      "total": 8972,
+      "hit_rate": 0.2091
+    }
+  },
+  "best_single": 0.1381,
+  "fused": 0.2091,
+  "fused_two_path": 0.2091,
+  "fusion_beats_single": true,
+  "generated_at": "2026-12-17T23:30:14Z"
+}

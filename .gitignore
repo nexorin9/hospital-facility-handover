@@ -1,0 +1,38 @@
+# 运行时与本机产物
+out/
+data/
+logs/
+*.log
+*.tmp
+*.temp
+
+# 凭据与本地配置
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.pytest_tmp/
+.tmp_pytest/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# 前端与构建
+node_modules/
+.next/
+target/
+
+# round 元数据（不属于发布产物）
+score.json
+
+# 注意：qrcode.jpg 是 README 关注区块引用的图片，必须随仓库发布，不得忽略。

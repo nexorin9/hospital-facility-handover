@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "total": 52,
+  "positive": 24,
+  "negative": 28,
+  "tp": 22,
+  "fp": 0,
+  "tn": 28,
+  "fn": 2,
+  "precision": 1.0,
+  "recall": 0.9167,
+  "reject_rate": 0.5769,
+  "meets_threshold": true,
+  "errors": [
+    {
+      "case_id": "G017",
+      "expected": "未闭环",
+      "predicted": "拒判",
+      "dimension": "拒判策略",
+      "rule": "E_UNKNOWN_STATE"
+    },
+    {
+      "case_id": "G022",
+      "expected": "未闭环",
+      "predicted": "拒判",
+      "dimension": "拒判策略",
+      "rule": "E_UNKNOWN_STATE"
+    }
+  ],
+  "generated_at": "2026-12-17T12:15:15Z"
+}

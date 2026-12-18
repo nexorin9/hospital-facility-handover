@@ -1,0 +1,3 @@
+﻿source_ref,row_no,error_code,raw,detail
+duty_log_night.xlsx,12,MISSING_COLUMN,（设施名称为空）停水,第12行设施名称列为空，无法绑定主键
+duty_log_night.xlsx,26,ENCODING_UNDECODABLE,卫生间�渗水,第26行含乱码替换符，隔离待人工补录

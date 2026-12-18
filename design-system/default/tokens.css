@@ -1,0 +1,159 @@
+/* tokens.css —— 由 src/hospital_handover/ui/theme.py 从 tokens.json 导出。
+   浅色为默认；深色为独立令牌组，不是浅色反相。 */
+
+:root {
+  --color-border: #E3E7EA;
+  --color-border-strong: #CFD6DA;
+  --color-brand: #0F6E6A;
+  --color-brand-active: #084846;
+  --color-brand-border: #B9DCD9;
+  --color-brand-hover: #0B5B58;
+  --color-brand-subtle: #E4F1F0;
+  --color-danger: #B42318;
+  --color-danger-hover: #912018;
+  --color-danger-subtle: #FEF3F2;
+  --color-info: #175CD3;
+  --color-info-subtle: #EFF8FF;
+  --color-on-brand: #FFFFFF;
+  --color-overlay: rgba(26, 31, 36, 0.45);
+  --color-page: #F7F8F8;
+  --color-ring: #0F6E6A;
+  --color-row-hover: #F4F7F7;
+  --color-row-selected: #E4F1F0;
+  --color-shadow: 0 1px 2px rgba(26, 31, 36, 0.06);
+  --color-success: #067647;
+  --color-success-subtle: #ECFDF3;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F4F5;
+  --color-surface-sunken: #E9EEEF;
+  --color-text: #1A1F24;
+  --color-text-placeholder: #98A2AC;
+  --color-text-secondary: #5B6670;
+  --color-warning: #B54708;
+  --color-warning-subtle: #FFFAEB;
+  --duration-1: 120;
+  --duration-2: 180;
+  --duration-3: 240;
+  --duration-4: 320;
+  --font-family-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-line-height-body: 1.5;
+  --font-line-height-numeric: 1.1;
+  --font-line-height-table: 1.35;
+  --font-line-height-tight: 1.25;
+  --font-size-2xl: 26;
+  --font-size-2xs: 11;
+  --font-size-3xl: 32;
+  --font-size-base: 14;
+  --font-size-lg: 16;
+  --font-size-sm: 13;
+  --font-size-xl: 20;
+  --font-size-xs: 12;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --radius-lg: 8px;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+  --size-content-max: 1280px;
+  --size-control: 36px;
+  --size-control-lg: 44px;
+  --size-control-sm: 32px;
+  --size-header: 40px;
+  --size-row: 36px;
+  --size-row-action: 44px;
+  --size-row-compact: 32px;
+  --size-sidebar: 240px;
+  --space-1: 4px;
+  --space-10: 40px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+[data-theme="dark"] {
+  --color-border: #2E3A3E;
+  --color-border-strong: #3E4C51;
+  --color-brand: #2AA39D;
+  --color-brand-active: #58C4BD;
+  --color-brand-border: #27514E;
+  --color-brand-hover: #3FB5AE;
+  --color-brand-subtle: #16302F;
+  --color-danger: #F97066;
+  --color-danger-hover: #FDA29B;
+  --color-danger-subtle: #2E1512;
+  --color-info: #53B1FD;
+  --color-info-subtle: #12233A;
+  --color-on-brand: #06201F;
+  --color-overlay: rgba(0, 0, 0, 0.55);
+  --color-page: #12181A;
+  --color-ring: #2AA39D;
+  --color-row-hover: #222C30;
+  --color-row-selected: #16302F;
+  --color-shadow: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --color-success: #47CD89;
+  --color-success-subtle: #0F2A1D;
+  --color-surface: #1A2225;
+  --color-surface-muted: #222C30;
+  --color-surface-sunken: #0E1416;
+  --color-text: #E6EDEF;
+  --color-text-placeholder: #71828A;
+  --color-text-secondary: #A3B1B6;
+  --color-warning: #FDB022;
+  --color-warning-subtle: #2E2010;
+  --duration-1: 120;
+  --duration-2: 180;
+  --duration-3: 240;
+  --duration-4: 320;
+  --font-family-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-line-height-body: 1.5;
+  --font-line-height-numeric: 1.1;
+  --font-line-height-table: 1.35;
+  --font-line-height-tight: 1.25;
+  --font-size-2xl: 26;
+  --font-size-2xs: 11;
+  --font-size-3xl: 32;
+  --font-size-base: 14;
+  --font-size-lg: 16;
+  --font-size-sm: 13;
+  --font-size-xl: 20;
+  --font-size-xs: 12;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --radius-lg: 8px;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+  --size-content-max: 1280px;
+  --size-control: 36px;
+  --size-control-lg: 44px;
+  --size-control-sm: 32px;
+  --size-header: 40px;
+  --size-row: 36px;
+  --size-row-action: 44px;
+  --size-row-compact: 32px;
+  --size-sidebar: 240px;
+  --space-1: 4px;
+  --space-10: 40px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+/* 动效降级：时长归零，只保留透明度变化，信息不丢失。
+   Qt 侧对应 theme.reduced_motion_enabled()（环境变量 HH_REDUCED_MOTION）。 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-1: 0ms;
+    --duration-2: 0ms;
+    --duration-3: 0ms;
+    --duration-4: 0ms;
+  }
+}
